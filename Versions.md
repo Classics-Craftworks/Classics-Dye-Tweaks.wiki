@@ -4,7 +4,7 @@
 | Minecraft Version | Pack Version |
 | :--: | :--: |
 | 25w37a - 1.21.9-pre2 | [v1.0.0-pre4](https://modrinth.com/resourcepack/classics-dye-tweaks/version/v1.0.0-pre4) |
-| 25w36a | [v1.0.0-pre3](https://modrinth.com/resourcepack/classics-dye-tweaks/version/v1.0.0-pre3) |
+| 25w36a - 25w36b | [v1.0.0-pre3](https://modrinth.com/resourcepack/classics-dye-tweaks/version/v1.0.0-pre3) |
 | 25w35a | [v1.0.0-pre1](https://modrinth.com/resourcepack/classics-dye-tweaks/version/v1.0.0-pre1) |
 | 25w31a - 25w34b | [v1.0.0-beta2](https://modrinth.com/resourcepack/classics-dye-tweaks/version/v1.0.0-beta2) |
 
