@@ -2,11 +2,11 @@ Welcome to the Classic's Dye Tweaks wiki!
 
 ## Overview
 
-* Tweaks the new dye textures introduced in Java Snapshot 25w31a by:
+* Tweaks the new dye textures introduced in Java 1.21.9 by:
     * Removing the palette strip from the bottom of all 16 textures
     * Raising the Blue Dye texture by 1 pixel
     * Adding 2 missing pixels to the bottom left of the Red Dye texture
-* Backports the new textures to Java Edition 1.20.2 - 1.21.8, with older versions planned for the future
+* Backports the new textures to Java Edition versions 1.13 – 1.21.8
 
 ![image](https://i.imgur.com/m9h3v6t.gif)
 
@@ -14,7 +14,7 @@ Welcome to the Classic's Dye Tweaks wiki!
 
 Here you can find a list of all previous versions of the resource pack.
 
-* [Versions](https://github.com/Classic36-Media/Classics-Dye-Tweaks/wiki/Versions)
+* [Versions](https://github.com/Classics-Craftworks/Classics-Dye-Tweaks/wiki/Versions)
 
 ***
 
