@@ -1,8 +1,16 @@
+## 2026
+
+### 26.1
+| Minecraft Version | Pack Version |
+| :--: | :--: |
+| 26.1-snap-1 - 26.1-pre-1 | [v1.2.0-pre1](https://modrinth.com/resourcepack/classics-dye-tweaks/version/v1.2.0-pre1) |
+
 ## 1.21
 
 ### 1.21.9 - 1.21.11
 | Minecraft Version | Pack Version |
 | :--: | :--: |
+| 1.21.9 - 1.21.11 | [v1.2.0-pre1](https://modrinth.com/resourcepack/classics-dye-tweaks/version/v1.2.0-pre1) |
 | **1.21.9 - 1.21.11** | [**v1.1.0**](https://modrinth.com/resourcepack/classics-dye-tweaks/version/v1.1.0) |
 | 25w37a - 1.21.9-rc1 | [v1.0.0-pre4](https://modrinth.com/resourcepack/classics-dye-tweaks/version/v1.0.0-pre4) |
 | 25w36a - 25w36b | [v1.0.0-pre3](https://modrinth.com/resourcepack/classics-dye-tweaks/version/v1.0.0-pre3) |
