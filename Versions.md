@@ -3,7 +3,7 @@
 ### 26.1
 | Minecraft Version | Pack Version |
 | :--: | :--: |
-| 26.1-snap-1 - 26.1-rc-1 | [v1.2.0-pre1](https://modrinth.com/resourcepack/classics-dye-tweaks/version/v1.2.0-pre1) |
+| 26.1-snap-1 - 26.1-rc-2 | [v1.2.0-pre1](https://modrinth.com/resourcepack/classics-dye-tweaks/version/v1.2.0-pre1) |
 
 ## 1.21
 
