@@ -11,7 +11,7 @@
 ### 1.21.9 - 1.21.11
 | Minecraft Version | Pack Version |
 | :--: | :--: |
-| **1.21.9 - 1.21.11** | [**v1.3.0**](https://modrinth.com/resourcepack/classics-dye-tweaks/version/v1.3.0) |
+| **1.21.9 - 1.21.11** | [**v1.4.0**](https://modrinth.com/resourcepack/classics-dye-tweaks/version/v1.4.0) |
 | 25w37a - 1.21.9-rc1 | [v1.0.0-pre4](https://modrinth.com/resourcepack/classics-dye-tweaks/version/v1.0.0-pre4) |
 | 25w36a - 25w36b | [v1.0.0-pre3](https://modrinth.com/resourcepack/classics-dye-tweaks/version/v1.0.0-pre3) |
 | 25w35a | [v1.0.0-pre1](https://modrinth.com/resourcepack/classics-dye-tweaks/version/v1.0.0-pre1) |
